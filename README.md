@@ -1,5 +1,7 @@
 # Komentár k zákonu č. 596/2003 Z. z., o štátnej správe v školstve a školskej samospráve
 
+> **Upozornenie:** Podľa Slov-Lexu bol predpis zrušený ustanovením čl. I § 86 bod 1 zákona č. 321/2025 Z. z. o školskej správe a o zmene a doplnení niektorých zákonov s účinnosťou od 1. 1. 2026; komentované znenie bolo účinné do 31. 12. 2025. Komentár zachytáva predchádzajúci právny stav a nie je výkladom platného práva (pozri komentár k zákonu č. 321/2025 Z. z., [Komentar-SK-SKSPR-321-2025](https://github.com/LexaurinTheDog/Komentar-SK-SKSPR-321-2025)).
+
 Odborný komentár k slovenskému zákonu o štátnej správe v školstve a školskej samospráve — základnému organizačnému (kompetenčnému) predpisu školského práva, ktorý upravuje sústavu orgánov štátnej správy v školstve (ministerstvo, regionálne úrady školskej správy, Štátna školská inšpekcia, riaditelia) a orgánov školskej samosprávy (obec, samosprávny kraj, rada školy, žiacka školská rada, školský parlament), ich pôsobnosť, tvorbu siete škôl a školských zariadení Slovenskej republiky, zaraďovanie, vyraďovanie a zmeny v sieti, zriaďovanie a zrušovanie škôl a školských zariadení, ako aj financovanie a kontrolu v tejto oblasti. Zákon nadobudol účinnosť 1. januára 2004. Komentár pokrýva Čl. I (§ 1 – § 40) — **67 paragrafových jednotiek**; Čl. II – IV (novelizačné a zrušovacie ustanovenia iných predpisov, účinnosť) nie sú predmetom tohto komentára.
 
 Konsolidované znenie k **1. 9. 2025** (najnovšie dostupné v lokálnom korpuse), zdroj [slov-lex.sk](https://www.slov-lex.sk/static/SK/ZZ/2003/596/20250901.html).
