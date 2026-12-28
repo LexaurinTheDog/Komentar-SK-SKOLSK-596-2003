@@ -447,6 +447,14 @@ Odsek 5 je procesnoprávnym ustanovením kľúčového významu – vymedzuje ok
 
 Odsek 6 rieši špecifickú otázku určenia odvolacieho orgánu proti rozhodnutiam riaditeľov súkromných a cirkevných škôl (kde odvolacím orgánom je zriaďovateľ, keďže tieto školy nemajú nadriadený orgán štátnej správy v bežnom zmysle) a proti rozhodnutiam riaditeľa základnej školy zriadenej obcou v konkrétne vymedzených veciach (§ 5 ods. 3 písm. a) a b) – opäť zriaďovateľ, teda obec). Osobitne dôležitá je posledná veta – ak je riaditeľ školy súčasne tou istou osobou ako zriaďovateľ (čo môže nastať typicky pri niektorých súkromných školách, kde zakladateľ školy je zároveň jej štatutárnym zástupcom a riaditeľom), zákon vylučuje, aby táto osoba rozhodovala „sama o sebe“ v odvolacom konaní, a namiesto toho ustanovuje povinné zriadenie najmenej trojčlennej odvolacej komisie, ktorej rozhodnutie podpisuje jej predseda – ide o dôležitú procesnú poistku proti stretu záujmov a proti formálnemu obchádzaniu práva na odvolanie.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [2Svk/30/2024](https://obcan.justice.sk/content/public/item/b77cb4c2-a11b-4888-baec-d5792e05b4e9) — 22. 5. 2025, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-2Svk-30-2024.md)
+  > „Žalovaný 2/ na základe žiadosti hlavného školského inšpektora začal správneho konanie o vyradenie školy zo siete škôl a školských zariadení, na ktoré sa primerane vzťahuje zákon č. 71/1967 Zb. o správnom konaní v znení neskorších predpisov (Správny poriadok), ak zákon č. 596/2003 Z. z. neustanovuje inak (§ 38 ods. 4 zákona č. 596/2003 Z. z., § 1 ods. 1 Správneho poriadku).“
+  >
+  > „S ohľadom na uvedenú osobitnú právnu úpravu účastníctva v konaní stanovenú zákonom č. 596/2003 Z. z. (§ 14 ods. 2 Správneho poriadku), ktorá výslovne určuje, o koho právach, právom chránených záujmoch alebo povinnostiach sa má konať alebo koho práva, právom chránené záujmy alebo povinnosti môžu byť rozhodnutím priamo dotknuté, je vylúčené uváženie správneho orgánu o tom, koho ďalšieho by sa mohlo rozhodovanie o vyradení školy priamo dotýkať.“
+  *Poznámka:* Pravidlo o použití všeobecného predpisu o správnom konaní je v aktuálnom znení v § 38 ods. 5.
+
 ### § 38a
 
 **Doslovné znenie:**

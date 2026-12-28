@@ -6,7 +6,7 @@
 
 ## O tomto komentári
 
-Komentár vznikol **výhradne z miestne dostupných materiálov** — konsolidovaného znenia zo štátneho portálu [Slov-Lex](https://www.slov-lex.sk/) (najnovšie dostupné znenie v lokálnom korpuse, účinné od **1. 9. 2025**). Ide o najaktuálnejšiu verziu dostupnú v lokálnom korpuse — zákon môže byť odvtedy ďalej novelizovaný a čitateľ by mal overiť aktuálne znenie na slov-lex.sk. Judikatúra bude doplnená neskôr, rovnako ako u sesterských komentárov na [github.com/LexaurinTheDog](https://github.com/LexaurinTheDog).
+Komentár vznikol **výhradne z miestne dostupných materiálov** — konsolidovaného znenia zo štátneho portálu [Slov-Lex](https://www.slov-lex.sk/) (najnovšie dostupné znenie v lokálnom korpuse, účinné od **1. 9. 2025**). Ide o najaktuálnejšiu verziu dostupnú v lokálnom korpuse — zákon môže byť odvtedy ďalej novelizovaný a čitateľ by mal overiť aktuálne znenie na slov-lex.sk. Výber judikatúry z miestnych zdrojov je uvedený pri jednotlivých ustanoveniach a v priečinku [judikatura/](judikatura/README.md).
 
 ## Základné údaje
 
