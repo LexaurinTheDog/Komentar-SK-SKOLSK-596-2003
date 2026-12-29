@@ -432,6 +432,13 @@ Odsek 2 rozširuje okruh školských úradov aj o obce, ktoré samy prahovú hod
 
 Odsek 3 stanovuje kvalifikačné predpoklady zamestnanca zabezpečujúceho odborné činnosti obce v oblasti školstva — tento zamestnanec musí popri všeobecných kvalifikačných predpokladoch pre príslušný druh a typ školy disponovať aj najmenej päťročnou pedagogickou praxou, teda rovnakou dobou praxe, aká sa vyžaduje aj od riaditeľa školy podľa § 3 ods. 5. Táto symetria požiadaviek je logická — zamestnanec obce rozhodujúci v druhostupňovom konaní alebo poskytujúci odborné poradenstvo riaditeľom musí mať odbornú autoritu a skúsenosť porovnateľnú s tými, ktorých činnosť posudzuje alebo usmerňuje.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Sžf/99/2014](https://www.nsud.sk/data/att/6c9/612925.6c5fa7.pdf) — 7. 9. 2015, rozsudok · [karta rozhodnutia](judikatura/NS-SR-3Sžf-99-2014.md)
+  > „Aj keď sú činností spadajúce pod prenesený výkon štátnej správy rozsiahle a rôznorodé a je potrebná súčinnosť odborníkov aj z iných oblastí, nič to nemení na tom, že práve ustanovenie § 7 ods. 3 zákona č. 596/2003 Z.z. upravuje výber takého zamestnanca, ktorý spĺňa kvalifikačné predpoklady.“
+  >
+  > „Žalobca pri použití poskytnutých prostriedkov zo štátneho rozpočtu SR na prenesený výkon štátnej správy na úseku školstva tak nepostupoval, a preto jeho konanie treba posúdiť ako porušenie finančnej disciplíny podľa § 31 ods. 1 písm. b/ zákona č. 523/2004 Z.z.“
+
 ### § 8
 
 **Doslovné znenie:**
