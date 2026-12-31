@@ -361,6 +361,10 @@ Sadzby pokút (odsek 3) sú diferencované – pri priestupku zákonného zástu
 
 Príslušnosť na prejednávanie priestupkov je rozdelená medzi obec (všeobecná príslušnosť pre priestupky podľa tohto zákona) a regionálny úrad (osobitná príslušnosť pre priestupok zamestnanca podľa odseku 2) – toto rozdelenie zodpovedá odlišnej povahe oboch okruhov priestupkov: kým dochádzka detí je záležitosťou úzko spätou s obcou (evidencia obyvateľstva, školský obvod), dodržiavanie politickej neutrality škôl patrí skôr do odbornej pôsobnosti štátnej správy školstva vykonávanej regionálnym úradom. Napokon odsek 5 subsidiárne odkazuje na všeobecný predpis o priestupkoch, ktorý sa uplatní na procesné otázky prejednávania priestupkov (konanie, dokazovanie, opravné prostriedky) v rozsahu, v akom tento zákon neustanovuje osobitnú úpravu.
 
+**Možný priestupok po zúžení skutku.** Po vrátení veci najvyšším súdom okresný súd pri 82 neospravedlnených hodinách za zostávajúce obdobie nezistil trestný čin podľa § 211 Trestného zákona. Pripustil posúdenie podľa vtedajšieho § 37 ods. 1, ale pre uplynutie lehoty podľa jeho záveru vec nepostúpil. O vine za priestupok nerozhodoval.
+
+*Okresný súd Prešov, uznesenie zo dňa 28. 8. 2019, [4T/103/2016](https://obcan.justice.sk/content/public/item/efddb1c1-dbf7-41a2-a1d2-dfab33b66a8a), ECLI:SK:OSPO:2019:8116011840.4.*
+
 ### § 37a
 
 **Doslovné znenie:**
