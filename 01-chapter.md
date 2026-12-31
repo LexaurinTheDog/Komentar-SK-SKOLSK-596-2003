@@ -107,7 +107,7 @@ Procesné záruky obsahuje odsek 9 (povinné, hoci nie vždy záväzné, vyjadre
   >
   > „Odvolací súd tak správne uzavrel, že pre platnosť rozhodnutia žalovaného zo dňa 09. decembra 2015, ktoré je rozhodnutím o odvolaní riaditeľa školy na návrh rady školy podľa § 3 ods. 8 písm. a) zákona č. 596/2003 Z. z. bol potrebný nový návrh rady školy.“
   *Poznámka:* Rozhodnutie vychádza zo znenia § 3 ods. 7 účinného v roku 2015; aktuálne znenie obsahuje ďalšie dôvody odvolania a v písm. b) vyžaduje závažné porušenie povinností.
-- *NS SR* [8Cdo/140/2019](https://www.nsud.sk/data/att/0d4/509407.4383b2.pdf) — 17. 9. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-8Cdo-140-2019.md)
+- *NS SR* [8Cdo/140/2019](https://www.nsud.sk/data/att/0d4/509407.4383b2.pdf) — 17. 9. 2020, uznesenie · [karta rozhodnutia](judikatura/NS-SR-8Cdo-140-2019.md)
   > „Pri posúdení otázok vznikajúcich v okolnostiach danej veci bolo podľa dovolacieho súdu potrebné, uplatňujúc zásadu lex specialis derogat legi generali, aplikovať a správne vyložiť ustanovenia právnych predpisov upravujúcich vznik a skončenie pracovného pomeru riaditeľa školy, pri tomto výklade dôsledne rozlišovať dve roviny vzťahov riaditeľa školy, a to rovinu funkčnú, t. j. funkčný vzťah riaditeľa k škole a k obci (zriaďovateľovi), a rovinu pracovnoprávnu, t. j. pracovnoprávny vzťah riaditeľa k škole.“
 
 ### § 3a

@@ -65,7 +65,7 @@ Vyťažených bolo 19 judikatúrnych téz z 15 miestnych rozhodnutí.
   > „Z dikcie predmetného ustanovenia vyplýva, že ide o obligatórne dôvody, na základe ktorých zriaďovateľ odvolá riaditeľa.“
   >
   > „Odvolací súd tak správne uzavrel, že pre platnosť rozhodnutia žalovaného zo dňa 09. decembra 2015, ktoré je rozhodnutím o odvolaní riaditeľa školy na návrh rady školy podľa § 3 ods. 8 písm. a) zákona č. 596/2003 Z. z. bol potrebný nový návrh rady školy.“
-- *NS SR* [8Cdo/140/2019](judikatura/NS-SR-8Cdo-140-2019.md) ([plný text](https://www.nsud.sk/data/att/0d4/509407.4383b2.pdf)) — 17. 9. 2020, rozsudok, citovaná pasáž
+- *NS SR* [8Cdo/140/2019](judikatura/NS-SR-8Cdo-140-2019.md) ([plný text](https://www.nsud.sk/data/att/0d4/509407.4383b2.pdf)) — 17. 9. 2020, uznesenie, citovaná pasáž
   > „Pri posúdení otázok vznikajúcich v okolnostiach danej veci bolo podľa dovolacieho súdu potrebné, uplatňujúc zásadu lex specialis derogat legi generali, aplikovať a správne vyložiť ustanovenia právnych predpisov upravujúcich vznik a skončenie pracovného pomeru riaditeľa školy, pri tomto výklade dôsledne rozlišovať dve roviny vzťahov riaditeľa školy, a to rovinu funkčnú, t. j. funkčný vzťah riaditeľa k škole a k obci (zriaďovateľovi), a rovinu pracovnoprávnu, t. j. pracovnoprávny vzťah riaditeľa k škole.“
 
 ### [§ 13](02-chapter.md)
